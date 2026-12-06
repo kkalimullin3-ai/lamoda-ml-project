@@ -9,17 +9,22 @@
 ```text
 lamoda-ml-project/
 ├── notebooks/
-│   └── 00_eda_baseline.ipynb      # EDA, baseline и анализ аномалий
+│   ├── 00_eda_baseline.ipynb      # EDA, baseline и анализ аномалий
+│   └── 01_model_comparison.ipynb  # Этап 3: сравнение и настройка моделей
 ├── data/
 │   ├── lamoda_cu_project.zip     # Исходные таблицы
 │   └── manifest.json            # Размеры и контрольные суммы файлов
 ├── docs/
-│   └── Требования к проекту.docx # ТЗ
+│   ├── Требования к проекту.docx # ТЗ проекта
+│   └── stage3_notebook_spec.md   # Формат и требования к ноутбуку этапа 3
 ├── requirements.txt             # Зависимости Python
+├── requirements-models.txt      # Дополнительные библиотеки моделей
 └── README.md                    # Описание и запуск проекта
 ```
 
 - [Основной ноутбук](notebooks/00_eda_baseline.ipynb)
+- [Ноутбук этапа 3](notebooks/01_model_comparison.ipynb)
+- [ТЗ на ноутбук этапа 3](docs/stage3_notebook_spec.md)
 - [Архив данных](data/lamoda_cu_project.zip)
 - [ТЗ проекта](docs/Требования%20к%20проекту.docx)
 
@@ -34,7 +39,15 @@ lamoda-ml-project/
 
 Всего 2 957 696 позиций, 815 365 заказов и 100 000 клиентов. Таблицы объединяем по `product_id`, затем агрегируем до уровня заказа. Ноутбук читает данные прямо из ZIP.
 
-## Текущие результаты
+## Этап 3
+
+В [отдельном ноутбуке](notebooks/01_model_comparison.ipynb) сравниваем модели на прежних данных и признаках. Он запускается самостоятельно, без выполнения EDA. Список моделей и настройки находятся в начале; подбор параметров, отбор признаков и экспорт результатов включаются отдельно.
+
+Для полного набора алгоритмов устанавливаем зависимости командой `python -m pip install -r requirements-models.txt`. На macOS XGBoost и LightGBM могут дополнительно требовать OpenMP (libomp). Если дополнительная библиотека недоступна, ноутбук отмечает пропуск и продолжает сравнение остальных моделей.
+
+[Открыть этап 3 в Colab](https://colab.research.google.com/github/kkalimullin3-ai/lamoda-ml-project/blob/main/notebooks/01_model_comparison.ipynb). Архив `lamoda_cu_project.zip` загружаем в файловую панель Colab.
+
+## Результаты baseline
 
 Мы проверили качество данных, изучили распределения, построили baseline и сравнили IQR с Isolation Forest.
 

@@ -45,7 +45,7 @@ lamoda-ml-project/
 
 Для полного набора алгоритмов устанавливаем зависимости командой `python -m pip install -r requirements-models.txt`. На macOS XGBoost и LightGBM могут дополнительно требовать OpenMP (libomp). Если дополнительная библиотека недоступна, ноутбук отмечает пропуск и продолжает сравнение остальных моделей.
 
-[Открыть этап 3 в Colab](https://colab.research.google.com/github/kkalimullin3-ai/lamoda-ml-project/blob/main/notebooks/01_model_comparison.ipynb). Архив `lamoda_cu_project.zip` загружаем в файловую панель Colab.
+[Открыть этап 3 в Colab](https://colab.research.google.com/github/kkalimullin3-ai/lamoda-ml-project/blob/main/notebooks/01_model_comparison.ipynb). Если архива данных нет в среде Colab, ноутбук скачает его автоматически из репозитория.
 
 ## Результаты baseline
 

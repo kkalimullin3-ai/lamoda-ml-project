@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+lamoda_cu_project/
+data/processed/
+reports/
+
+
+.local_archive/
+.tools/
+.env
+.env.*
+!.env.example
+data/raw/
+artifacts/
+*.joblib

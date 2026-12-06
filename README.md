@@ -34,29 +34,6 @@ lamoda-ml-project/
 
 Всего 2 957 696 позиций, 815 365 заказов и 100 000 клиентов. Таблицы объединяем по `product_id`, затем агрегируем до уровня заказа. Ноутбук читает данные прямо из ZIP.
 
-## Запуск
-
-Рекомендуем Python 3.12.
-
-```bash
-git clone https://github.com/kkalimullin3-ai/lamoda-ml-project.git
-cd lamoda-ml-project
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m jupyterlab notebooks/00_eda_baseline.ipynb
-```
-
-В Windows PowerShell активируем окружение командой `.venv\Scripts\Activate.ps1`.
-
-Открываем ноутбук и запускаем все ячейки сверху вниз. В файле уже сохранены результаты предыдущего выполнения.
-
-### Google Colab
-
-1. [Открываем ноутбук в Colab](https://colab.research.google.com/github/kkalimullin3-ai/lamoda-ml-project/blob/main/notebooks/00_eda_baseline.ipynb).
-2. Скачиваем [архив данных](https://github.com/kkalimullin3-ai/lamoda-ml-project/raw/refs/heads/main/data/lamoda_cu_project.zip) и загружаем его в файловую панель Colab.
-3. Запускаем ячейки по порядку. При необходимости устанавливаем зависимости из `requirements.txt`.
-
 ## Текущие результаты
 
 Мы проверили качество данных, изучили распределения, построили baseline и сравнили IQR с Isolation Forest.

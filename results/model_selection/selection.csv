@@ -1,0 +1,76 @@
+stage,family,trial,status,value,note
+search,Ridge,H0,complete,34.69713130071564,W1 W2
+search,Ridge,T1,complete,34.6994975232842,W1 W2
+search,Ridge,T2,complete,34.68586033811011,W1 W2
+search,Ridge,T3,complete,34.621093943086095,W1 W2
+search,RF,H0,complete,33.89543300857229,W1 W2
+search,RF,T1,complete,33.925861465983374,W1 W2
+search,RF,T2,complete,33.89525129845493,W1 W2
+search,RF,T3,complete,33.7639243781628,W1 W2
+search,LightGBM,H0,complete,33.69214845610696,W1 W2
+search,LightGBM,T1,complete,33.73674818717083,W1 W2
+search,LightGBM,T2,complete,33.87187008046087,W1 W2
+search,LightGBM,T3,complete,33.63574471046428,W1 W2
+search,LightGBM,T4,complete,33.70952770265447,W1 W2
+search,CatBoost,H0,complete,33.6752777583499,W1 W2
+search,CatBoost,T1,complete,33.67151188644426,W1 W2
+search,CatBoost,T2,complete,33.662284785805255,W1 W2
+search,CatBoost,T3,complete,33.64683292277992,W1 W2
+search,CatBoost,T4,complete,33.84406435681994,W1 W2
+search,Hybrid,H0,complete,33.614916828186466,W1 W2
+search,Hybrid,T1,complete,33.78961527626305,W1 W2
+search,Hybrid,T2,complete,33.68105351316768,W1 W2
+search,Hybrid,T3,complete,33.73300640402981,W1 W2
+search,Hybrid,T4,complete,33.72386439735878,W1 W2
+shortlist,Hybrid,H0,finalist,33.882425667387835,FULL W1 W2 W3 W4
+shortlist,LightGBM,T3,finalist,33.89889175480938,FULL W1 W2 W3 W4
+review,Hybrid,JAN,candidate,-0.013016404294300798,customer_last_buy_rate
+review,LightGBM,JAN,candidate,-0.020353371043853485,customer_last_buy_rate
+review,Hybrid,W1,candidate,-0.013906274576287103,hist_brand_rate_item_returned_wmean
+review,Hybrid,W1,candidate,-0.035711136036161405,hist_brand_ratio_ordered_wmean
+review,Hybrid,W1,candidate,-0.018860977675711866,hist_cat_orders_pmean
+review,Hybrid,W1,candidate,-0.005912959406758489,hist_cat_rate_item_canceled_wmean
+review,Hybrid,W1,candidate,-0.029929403334969608,hist_cg_cat_items_pmean
+review,Hybrid,W1,candidate,-0.02856408903553671,hist_cg_cat_orders_min
+review,Hybrid,W1,candidate,-0.02888584293967824,size_ratio
+review,LightGBM,W1,candidate,-0.009495767321556058,hist_brand_rate_item_returned_wmean
+review,LightGBM,W1,candidate,-0.007162467292451425,hist_brand_ratio_ordered_wmean
+review,LightGBM,W1,candidate,-0.0066571669744107,hist_cat_orders_pmean
+review,LightGBM,W1,candidate,-0.004495171522745522,hist_cat_rate_item_canceled_wmean
+review,LightGBM,W1,candidate,-0.012743453503223635,hist_cg_cat_items_pmean
+review,LightGBM,W1,candidate,-0.008849548902630034,hist_cg_cat_orders_min
+review,LightGBM,W1,candidate,-0.03784061169116768,size_ratio
+review,Hybrid,W2,candidate,-0.09820616740921082,cust_delta_shipped
+review,Hybrid,W2,candidate,-0.08570002390938498,cust_n_dates
+review,Hybrid,W2,candidate,-0.03972923974009888,hist_cat_orders_min
+review,LightGBM,W2,candidate,-0.016149210070504693,cust_delta_shipped
+review,LightGBM,W2,candidate,-0.048756117871172934,cust_n_dates
+review,LightGBM,W2,candidate,-0.004773142467516323,hist_cat_orders_min
+review,Hybrid,W3,candidate,-0.020153158675609007,hist_subcat_items_pmean
+review,LightGBM,W3,candidate,-0.011892324187765268,hist_subcat_items_pmean
+review,Hybrid,W4,candidate,0.0,cur_brand_hhi
+review,Hybrid,W4,candidate,0.0,cur_cat_home_k
+review,Hybrid,W4,candidate,0.0,cur_cat_toys_k
+review,Hybrid,W4,candidate,0.0,cur_cat_toys_share
+review,Hybrid,W4,candidate,-0.024519703404789085,hist_brand_rate_item_rejected_wmean
+review,Hybrid,W4,candidate,-0.006493363984276357,hist_brand_rate_item_returned_wmean
+review,Hybrid,W4,candidate,0.0,hist_brand_ratio_shipped_weight
+review,Hybrid,W4,candidate,-0.014882567917368306,hist_cg_cat_delta_shipped_max
+review,Hybrid,W4,candidate,-0.011127904602597027,hist_cg_cat_known_weight
+review,Hybrid,W4,candidate,0.0,hist_cg_cat_ratio_shipped_weight
+review,Hybrid,W4,candidate,0.0,n_brands
+review,Hybrid,W4,candidate,-0.00461964545525575,n_categories
+review,Hybrid,W4,candidate,0.0,no_history
+review,LightGBM,W4,candidate,0.0,cur_brand_hhi
+review,LightGBM,W4,candidate,0.0,cur_cat_home_k
+review,LightGBM,W4,candidate,0.0,cur_cat_toys_k
+review,LightGBM,W4,candidate,0.0,cur_cat_toys_share
+review,LightGBM,W4,candidate,-0.03789233735833904,hist_brand_rate_item_rejected_wmean
+review,LightGBM,W4,candidate,-0.008771818261988074,hist_brand_rate_item_returned_wmean
+review,LightGBM,W4,candidate,0.0,hist_brand_ratio_shipped_weight
+review,LightGBM,W4,candidate,-0.004126414902484043,hist_cg_cat_delta_shipped_max
+review,LightGBM,W4,candidate,-0.0009734593201400799,hist_cg_cat_known_weight
+review,LightGBM,W4,candidate,0.0,hist_cg_cat_ratio_shipped_weight
+review,LightGBM,W4,candidate,-7.97603792790369e-05,n_brands
+review,LightGBM,W4,candidate,0.0,n_categories
+review,LightGBM,W4,candidate,0.0,no_history

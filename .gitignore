@@ -1,27 +1,17 @@
-# Локальное окружение и Jupyter
 .venv/
-.env
-.env.*
-!.env.example
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
-catboost_info/
-*.pyc
+lamoda_cu_project/
+data/processed/
+reports/
 
-# Распакованные таблицы и производные выборки
-/data/raw/
-/data/prepared/
-*.parquet
 
-# Бинарные модели и построчные прогнозы
+.local_archive/
+.tools/
+.env
+.env.*
+!.env.example
+data/raw/
+artifacts/
 *.joblib
-*.cbm
-*.pkl
-/results/**/predictions.csv
-/results/**/train.csv
-/results/**/*_items.csv
-
-# Дополнительные локальные прогоны
-/models/**/20??????_*/
-/results/**/20??????_*/

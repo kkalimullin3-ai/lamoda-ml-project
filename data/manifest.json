@@ -1,0 +1,18 @@
+{
+  "data/lamoda_cu_project.zip": {
+    "bytes": 42197562,
+    "sha256": "c89090195235f921f445af4e04cf004a72d3c167a30036e6b7552c1ff1887d0f"
+  },
+  "docs/Требования к проекту.docx": {
+    "bytes": 28682,
+    "sha256": "ea34caabaf97404c1de223d8c659fa9c2dbf406fb9fcc06d38cdf202e8ee37c8"
+  },
+  "inside_archive/products.parquet": {
+    "bytes": 7023980,
+    "sha256": "846fabd29517f0aa0c05199f1f8b01d50dfe052bceef479259b1fccc8d90fa46"
+  },
+  "inside_archive/project_orders.parquet": {
+    "bytes": 54763829,
+    "sha256": "8c696bee6b98ad0949464c273b5b8e8ecb2fc6355156ed2fddaf4673c1e3700a"
+  }
+}

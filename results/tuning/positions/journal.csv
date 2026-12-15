@@ -1,0 +1,5 @@
+window,mode,cutoff,orders,items,seconds,version
+JAN,equal_order,2021-12-17,738943,2710898,166.17,1.2.10
+JAN,equal_item,2021-12-17,738943,2710898,156.46,1.2.10
+W1,equal_order,2020-12-18,255628,978482,60.08,1.2.10
+W1,equal_item,2020-12-18,255628,978482,59.88,1.2.10
